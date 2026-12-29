@@ -1,0 +1,13 @@
+*.exe
+*.out
+output/
+.vscode/
+.DS_Store
+*.csv
+# binaries without extension
+*
+!*/
+!*.cpp
+!*.py
+!*.md
+!.gitignore
