@@ -1,24 +1,3 @@
-// i'll code it later
-// vector<pi> -> {max, min}
-// pending -> the same
-// update -> sum values || change values (i'll do both) -> 2 pendinggs ({int, bool}, to see if it sums or it changes directly)
-/*
-Hay un campo de trigo con diferentes bichos de diferente nivel, 
-los insecticidas tienen cada uno un rango, i.e., si hay bichos de nivel 1
-al lado de nivel 10, se necesita un insecticida de nivel 10 para alcanzar los diferentez bichos. (max) - (min) + 1.
-Se va apuntando cuando los bichos de una zona suben de nivel desde la parcela a hasta b,
-y cuando unas parcelas contiguas les llueve, desde a hasta b, hay que usar insecticida de nuevo.
-El granjero no le importa los costes, solo quiere, para cada vez que llueva, usar un unico insecticida
-para esa zona del menor nivel para evitar que la cosecha se empeore
-
-Se empieza con un cultivo de N parcelas lineal, en el que cada parcela tiene bichos de nivel a_i
-Se escribe Q, las consultas, con un S para subir de nivel seguido de a y b, el rango y v, los niveles que suben.
-o una P para consultar el pesticida necesario entre a y b.
-
-solvePending-> max + val, min + val 
-
-neutro -> {-INF, INF}
-*/
 #include <iostream>
 #include <vector>
 #include <cassert>
