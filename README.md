@@ -1,6 +1,6 @@
 # Competitive programming
 
-My solutions to competitive programming problems and olympiad training, mostly in C++ (1051 source files).
+My solutions to competitive programming problems and olympiad training, mostly in C++.
 
 ## Contents
 
